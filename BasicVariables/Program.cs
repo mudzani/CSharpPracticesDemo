@@ -14,6 +14,7 @@
             decimal myEstimatedNetWorth = 250000.00m;
             string myLinkedIn = "https://www.linkedin.com/";
 
+            Console.WriteLine("TESTING CI /ACTIONS ");
         }
     }
 }
