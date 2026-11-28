@@ -4,10 +4,16 @@
     {
         static void Main(string[] args)
         {
-
-            Console.WriteLine("Hello, World!");
-
         
+
+            // Basic Variables
+            int myAge = 20;
+            double myHeight = 1.78;
+            string myNickname = "Donnt";
+            bool isPermanentResident = true;
+            decimal myEstimatedNetWorth = 250000.00m;
+            string myLinkedIn = "https://www.linkedin.com/";
+
         }
     }
 }
